@@ -1,3 +1,6 @@
+# This file should be named slack-bot.py
+# changed to .txt to stop it from being run for the moment
+
 import os
 import json
 import re
